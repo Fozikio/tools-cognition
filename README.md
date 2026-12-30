@@ -1,5 +1,8 @@
 # @fozikio/tools-cognition
 
+> **This repository is archived.** These tools have been part of [cortex-engine](https://github.com/Fozikio/cortex-engine) since 1.0.0, and that project is finished too. Nothing here is maintained.
+
+
 Cognitive tools plugin for [cortex-engine](https://www.npmjs.com/package/@fozikio/cortex-engine) — the epistemic write/read surface for an agent's memory.
 
 ## Tools
